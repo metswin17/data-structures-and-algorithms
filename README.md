@@ -29,3 +29,4 @@ To run your tests
 - [Class 03 - Binary Search](javascript/code-challenges/401/array-binary-search/README.md)
 - [Class 08 - Zip Two Linked Lists](javascript/linked-list-zip/README.md)
 - [Class 10 - Stack and Queue](javascript/stack-and-queue/README.md)
+- [Class 35 - Graph Implementation](javascript/graph/README.md)
