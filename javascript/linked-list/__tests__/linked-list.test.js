@@ -229,3 +229,65 @@ describe('Linked List Insertions - Class 06', () => {
   });
 
 });
+
+describe('Linked List Kth From End - Class 07', () => {
+  let list;
+
+  beforeEach(() => {
+    list = new LinkedList();
+
+    list.append(1);
+    list.append(3);
+    list.append(8);
+    list.append(2);
+    list.append(5);
+  });
+
+  it('returns the value of a node in the middle', () => {
+    expect(list.kthFromEnd(2)).toBe(8);
+  });
+
+  it('returns the last node when k is zero', () => {
+    expect(list.kthFromEnd(0)).toBe(5);
+  });
+
+  it('returns the first node when k is length minus one', () => {
+    expect(list.kthFromEnd(4)).toBe(1);
+  });
+
+  it('returns null when k is greater than the length', () => {
+    expect(list.kthFromEnd(6)).toBeNull();
+  });
+
+  it('returns null when k equals the length', () => {
+    expect(list.kthFromEnd(5)).toBeNull();
+  });
+
+  it('returns null when k is negative', () => {
+    expect(list.kthFromEnd(-1)).toBeNull();
+  });
+
+  it('returns null when k is not an integer', () => {
+    expect(list.kthFromEnd(1.5)).toBeNull();
+  });
+
+  it('returns the value of a single-node list', () => {
+    const singleList = new LinkedList();
+    singleList.append(7);
+
+    expect(singleList.kthFromEnd(0)).toBe(7);
+  });
+
+  it('returns null when k is invalid for a single-node list', () => {
+    const singleList = new LinkedList();
+    singleList.append(7);
+
+    expect(singleList.kthFromEnd(1)).toBeNull();
+  });
+
+  it('returns null for an empty linked list', () => {
+    const emptyList = new LinkedList();
+
+    expect(emptyList.kthFromEnd(0)).toBeNull();
+  });
+});
