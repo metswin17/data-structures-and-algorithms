@@ -21,6 +21,68 @@ class LinkedList {
 
   }
 
+  append(newValue) {
+    const newNode = new Node(newValue);
+
+    if (this.head === null) {
+      this.head = newNode;
+      return;
+    }
+
+    let current = this.head;
+
+    while (current.next !== null) {
+      current = current.next;
+    }
+
+    current.next = newNode;
+  }
+
+  insertBefore(value, newValue) {
+    if (this.head === null) {
+      throw new Error('Target value not found');
+    }
+
+    if (this.head.value === value) {
+      this.insert(newValue);
+      return;
+    }
+
+    let current = this.head;
+
+    while (current.next !== null) {
+      if (current.next.value === value) {
+        const newNode = new Node(newValue);
+
+        newNode.next = current.next;
+        current.next = newNode;
+        return;
+      }
+
+      current = current.next;
+    }
+
+    throw new Error('Target value not found');
+  }
+
+  insertAfter(value, newValue) {
+    let current = this.head;
+
+    while (current !== null) {
+      if (current.value === value) {
+        const newNode = new Node(newValue);
+
+        newNode.next = current.next;
+        current.next = newNode;
+        return;
+      }
+
+      current = current.next;
+    }
+
+    throw new Error('Target value not found');
+  }
+
   includes(value) {
     let current = this.head;
   
