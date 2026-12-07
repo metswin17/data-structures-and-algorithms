@@ -27,6 +27,8 @@ To run your tests
 - [Class 01 - Reverse an Array](javascript/code-challenges/401/array-reverse/README.md)
 - [Class 02 - Insert and Shift an Array](javascript/code-challenges/401/array-insert-shift/README.md)
 - [Class 03 - Binary Search](javascript/code-challenges/401/array-binary-search/README.md)
+- [Class 05 - Linked List Implementation](javascript/linked-list/README.md)
+- [Class 06 - Linked List Insertions](javascript/linked-list-insertions/README.md)
 - [Class 08 - Zip Two Linked Lists](javascript/linked-list-zip/README.md)
 - [Class 10 - Stack and Queue](javascript/stack-and-queue/README.md)
 - [Class 35 - Graph Implementation](javascript/graph/README.md)
