@@ -83,6 +83,39 @@ class LinkedList {
     throw new Error('Target value not found');
   }
 
+  countNodes() {
+    let current = this.head;
+    let count = 0;
+
+    while (current !== null) {
+      count++;
+      current = current.next;
+    }
+
+    return count;
+  }
+
+  kthFromEnd(k) {
+    if (!Number.isInteger(k) || k < 0) {
+      return null;
+    }
+
+    const length = this.countNodes();
+
+    if (k >= length) {
+      return null;
+    }
+
+    const targetIndex = length - 1 - k;
+    let current = this.head;
+
+    for (let i = 0; i < targetIndex; i++) {
+      current = current.next;
+    }
+
+    return current.value;
+  }
+
   includes(value) {
     let current = this.head;
   
