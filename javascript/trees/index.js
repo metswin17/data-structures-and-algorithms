@@ -13,6 +13,30 @@ class BinaryTree {
     this.root = root;
   }
 
+  findMaximumValue() {
+    if (this.root === null) {
+      return null;
+    }
+
+    let max = this.root.value;
+
+    const traverse = (node) => {
+      if (node === null) {
+        return;
+      }
+
+      if (node.value > max) {
+        max = node.value;
+      }
+
+      traverse(node.left);
+      traverse(node.right);
+    };
+
+    traverse(this.root);
+    return max;
+  }
+
   preOrder() {
     const results = [];
 
