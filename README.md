@@ -37,4 +37,5 @@ To run your tests
 - [Class 13 - Multi-Bracket Validation](javascript/stack-queue-brackets/README.md)
 - [Class 15 - Binary Tree and Binary Search Tree](javascript/trees/README.md)
 - [Class 16 - Tree Maximum Value](javascript/tree-max/README.md)
+- [Class 17 - Breadth-first Traversal](javascript/tree-breadth-first/README.md)
 - [Class 35 - Graph Implementation](javascript/graph/README.md)
