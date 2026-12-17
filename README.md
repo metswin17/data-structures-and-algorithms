@@ -42,4 +42,5 @@ To run your tests
 - [Class 26 - Insertion Sort](javascript/sorting/insertion/README.md)
 - [Class 27 - Merge Sort](javascript/sorting/merge/README.md)
 - [Class 28: Sorting Comparisons](javascript/sorting/comparisons/README.md)
+- [Class 31: Hashmap Repeated Word](javascript/hashmap-repeated-word/README.md)
 - [Class 35 - Graph Implementation](javascript/graph/README.md)
