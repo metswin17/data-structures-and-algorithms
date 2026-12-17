@@ -40,4 +40,5 @@ To run your tests
 - [Class 17 - Breadth-first Traversal](javascript/tree-breadth-first/README.md)
 - [Class 18 - FizzBuzz Tree](javascript/tree-fizz-buzz/README.md)
 - [Class 26 - Insertion Sort](javascript/sorting/insertion/README.md)
+- [Class 27 - Merge Sort](javascript/sorting/merge/README.md)
 - [Class 35 - Graph Implementation](javascript/graph/README.md)
